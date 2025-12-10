@@ -1,6 +1,8 @@
 package com.example.haus.util;
 
+import com.example.haus.constant.MediaType;
 import com.example.haus.domain.entity.product.Category;
+import com.example.haus.domain.entity.product.Media;
 import com.example.haus.domain.entity.product.Product;
 import com.example.haus.domain.entity.product.ProductVariation;
 import com.example.haus.repository.CategoryRepository;
@@ -18,8 +20,10 @@ import org.springframework.stereotype.Component;
 
 import java.io.IOException;
 import java.io.InputStream;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Optional;
+import java.util.Set;
 
 @Component
 @RequiredArgsConstructor
@@ -94,6 +98,7 @@ public class AppDataSeeder implements ApplicationRunner {
                             }
                         }
                         // -----------------------------------------------------------
+                        addMedias(product, dto.medias);
 
                         productRepository.save(product);
                     }
@@ -139,6 +144,7 @@ public class AppDataSeeder implements ApplicationRunner {
         public Integer inventoryQuantity;
         public String material;
         public List<String> categories;
+        public List<String> medias;
     }
 
     void seedProductVariation() {
@@ -218,5 +224,28 @@ public class AppDataSeeder implements ApplicationRunner {
         public Integer soldQuantity;
         public Boolean isDeleted;
         public Long productId;
+    }
+
+    private void addMedias(Product product, List<String> mediaUrls) {
+        if (mediaUrls == null || mediaUrls.isEmpty()) {
+            return;
+        }
+
+        Set<Media> medias = new HashSet<>();
+        for (String url : mediaUrls) {
+            if (url == null || url.isBlank()) {
+                continue;
+            }
+            Media media = Media.builder()
+                    .url(url)
+                    .type(MediaType.Image)
+                    .product(product)
+                    .build();
+            medias.add(media);
+        }
+
+        if (!medias.isEmpty()) {
+            product.setMedias(medias);
+        }
     }
 }

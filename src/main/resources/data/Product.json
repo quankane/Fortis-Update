@@ -1,407 +1,467 @@
 [
   {
-    "productCode": "SKU2145678901",
-    "productName": "Giường ngủ gỗ sồi",
-    "price": 8500000.0,
-    "description": "Giường ngủ cao cấp làm từ gỗ sồi tự nhiên, thiết kế hiện đại",
-    "detailDescription": "Giường ngủ gỗ sồi tự nhiên với thiết kế tối giản, phù hợp cho phòng ngủ hiện đại.\nKích thước: 200x180x90cm\nChất liệu: Gỗ sồi tự nhiên\nBảo hành: 2 năm\nMàu sắc: Nâu gỗ tự nhiên",
-    "inventoryQuantity": 25,
-    "material": "gỗ",
-    "soldQuantity": 1503,
-    "categories": [
-      "Phòng ngủ"
-    ]
-  },
-  {
-    "productCode": "SKU3892745610",
-    "productName": "Tủ quần áo 4 cánh",
-    "price": 12000000.0,
-    "description": "Tủ quần áo 4 cánh rộng rãi với nhiều ngăn chứa tiện lợi",
-    "detailDescription": "Tủ quần áo 4 cánh với thiết kế thông minh, tối ưu hóa không gian lưu trữ.\nKích thước: 200x220x60cm\nChất liệu: Gỗ MDF phủ melamine\nMàu sắc: Trắng/Nâu\nTrang bị: Ray trượt êm, gương soi trong",
-    "inventoryQuantity": 15,
-    "material": "gỗ",
-    "soldQuantity": 3009,
-    "categories": [
-      "Phòng ngủ"
-    ]
-  },
-  {
-    "productCode": "SKU5674823901",
-    "productName": "Bàn trang điểm có gương",
-    "price": 3500000.0,
-    "description": "Bàn trang điểm nhỏ gọn với gương LED và ngăn kéo",
-    "detailDescription": "Bàn trang điểm hiện đại với gương LED và nhiều ngăn chứa tiện ích.\nKích thước: 100x40x150cm\nTính năng: Đèn LED, 3 ngăn kéo\nChất liệu: Gỗ công nghiệp cao cấp\nMàu sắc: Trắng tinh khôi",
-    "inventoryQuantity": 30,
-    "material": "gỗ",
-    "soldQuantity": 4509,
-    "categories": [
-      "Phòng ngủ"
-    ]
-  },
-  {
-    "productCode": "SKU9876543210",
-    "productName": "Sofa góc L da thật",
-    "price": 18000000.0,
-    "description": "Sofa góc L bọc da thật, thiết kế sang trọng cho phòng khách",
-    "detailDescription": "Sofa góc L cao cấp bọc da thật 100%, khung gỗ thông chắc chắn.\nKích thước: 280x200x85cm\nChất liệu: Da thật, khung gỗ thông\nMàu sắc: Nâu đậm, Đen, Trắng kem\nTính năng: Có thể tháo rời để vệ sinh",
-    "inventoryQuantity": 10,
-    "material": "da",
-    "soldQuantity": 2287,
-    "categories": [
-      "Phòng khách"
-    ]
-  },
-  {
-    "productCode": "SKU1357924680",
-    "productName": "Bàn trà mặt kính cường lực",
-    "price": 4200000.0,
-    "description": "Bàn trà hiện đại với mặt kính cường lực và chân inox",
-    "detailDescription": "Bàn trà thiết kế hiện đại với mặt kính cường lực 12mm an toàn.\nKích thước: 120x60x45cm\nChất liệu: Kính cường lực, chân inox 304\nTính năng: Chống trầy xước, dễ vệ sinh\nBảo hành: 1 năm",
-    "inventoryQuantity": 20,
-    "material": "đá",
-    "soldQuantity": 9007,
-    "categories": [
-      "Phòng khách"
-    ]
-  },
-  {
-    "productCode": "SKU2468013579",
-    "productName": "Kệ tivi gỗ walnut",
-    "price": 6800000.0,
-    "description": "Kệ tivi làm từ gỗ walnut cao cấp với ngăn chứa đa năng",
-    "detailDescription": "Kệ tivi gỗ walnut tự nhiên với thiết kế tối giản, phù hợp TV từ 55-75 inch.\nKích thước: 180x40x55cm\nChất liệu: Gỗ walnut tự nhiên\nTính năng: 2 ngăn kéo, 2 ngăn mở\nMàu sắc: Nâu walnut tự nhiên",
-    "inventoryQuantity": 18,
-    "material": "gỗ",
-    "soldQuantity": 8886,
-    "categories": [
-      "Phòng khách"
-    ]
-  },
-  {
-    "productCode": "SKU8642097531",
-    "productName": "Ghế armchair bọc vải",
-    "price": 5500000.0,
-    "description": "Ghế armchair êm ái bọc vải cao cấp với thiết kế ergonomic",
-    "detailDescription": "Ghế armchair với thiết kế ergonomic, bọc vải cao cấp chống bụi bẩn.\nKích thước: 80x85x95cm\nChất liệu: Vải polyester cao cấp, khung gỗ sồi\nMàu sắc: Xám, Be, Xanh navy\nTính năng: Có thể xoay 360 độ",
-    "inventoryQuantity": 25,
-    "material": "vải",
-    "soldQuantity": 2206,
-    "categories": [
-      "Phòng khách",
-      "Phòng ngủ",
-      "Văn phòng tại nhà̉"
-    ]
-  },
-  {
-    "productCode": "SKU7539614280",
-    "productName": "Bàn ghế sân vườn rattan",
-    "price": 9200000.0,
-    "description": "Bộ bàn ghế sân vườn bằng mây rattan tự nhiên, chống thấm nước",
-    "detailDescription": "Bộ bàn ghế sân vườn rattan cao cấp gồm 1 bàn và 4 ghế.\nKích thước bàn: 120x70x75cm\nKích thước ghế: 60x60x85cm\nChất liệu: Rattan tự nhiên, đệm chống nước\nBảo hành: 1 năm",
-    "inventoryQuantity": 12,
-    "material": "gỗ",
-    "soldQuantity": 2925,
-    "categories": [
-      "Ngoài trời"
-    ]
-  },
-  {
-    "productCode": "SKU3691472580",
-    "productName": "Ghế xích đu sân vườn",
-    "price": 7500000.0,
-    "description": "Ghế xích đu đôi cho sân vườn với khung thép sơn tĩnh điện",
-    "detailDescription": "Ghế xích đu đôi cho 2 người với mái che chống tia UV.\nKích thước: 170x110x165cm\nTải trọng: 200kg\nChất liệu: Khung thép sơn tĩnh điện, vải polyester\nTính năng: Mái che có thể điều chỉnh",
-    "inventoryQuantity": 8,
-    "material": "vải",
-    "soldQuantity": 5427,
-    "categories": [
-      "Ngoài trời"
-    ]
-  },
-  {
-    "productCode": "SKU1593578240",
-    "productName": "Ô dù sân vườn 3m",
-    "price": 3200000.0,
-    "description": "Ô dù lớn chống tia UV cho khu vực ngoài trời",
-    "detailDescription": "Ô dù sân vườn cao cấp với chức năng chống tia UV 98%.\nĐường kính: 3m\nChất liệu: Vải polyester chống tia UV, cần nhôm\nTính năng: Có thể nghiêng, tự động mở/đóng\nMàu sắc: Xanh navy, Be, Xám",
-    "inventoryQuantity": 15,
-    "material": "vải",
-    "soldQuantity": 9258,
-    "categories": [
-      "Ngoài trời"
-    ]
-  },
-  {
-    "productCode": "SKU9517346820",
-    "productName": "Bộ bàn ăn 6 ghế",
-    "price": 15000000.0,
-    "description": "Bộ bàn ăn gỗ cao cấp cho 6 người với thiết kế cổ điển",
-    "detailDescription": "Bộ bàn ăn gồm 1 bàn tròn và 6 ghế, phù hợp cho gia đình 6 người.\nKích thước bàn: Φ150x75cm\nChất liệu: Gỗ sồi tự nhiên\nGhế có đệm êm, bọc da PU\nMàu sắc: Nâu gỗ tự nhiên",
-    "inventoryQuantity": 8,
-    "material": "gỗ",
-    "soldQuantity": 2125,
-    "categories": [
-      "Phòng ăn"
-    ]
-  },
-  {
-    "productCode": "SKU4826179350",
-    "productName": "Tủ rượu gỗ walnut",
-    "price": 8800000.0,
-    "description": "Tủ rượu cao cấp với kệ kính và đèn LED trang trí",
-    "detailDescription": "Tủ rượu gỗ walnut với thiết kế sang trọng, có thể chứa 50 chai rượu.\nKích thước: 120x40x180cm\nTính năng: Kệ kính, đèn LED, khóa an toàn\nChất liệu: Gỗ walnut tự nhiên\nBảo hành: 2 năm",
-    "inventoryQuantity": 6,
-    "material": "gỗ",
-    "soldQuantity": 1245,
-    "categories": [
-      "Phòng ăn"
-    ]
-  },
-  {
-    "productCode": "SKU7184629350",
-    "productName": "Ghế ăn bọc velvet",
-    "price": 2200000.0,
-    "description": "Ghế ăn cao cấp bọc vải velvet mềm mại với chân inox",
-    "detailDescription": "Ghế ăn thiết kế hiện đại với vải velvet cao cấp và chân inox sáng bóng.\nKích thước: 45x50x82cm\nChất liệu: Vải velvet, chân inox 304\nMàu sắc: Xanh navy, Hồng, Xám\nĐệm mút cao cấp êm ái",
-    "inventoryQuantity": 40,
-    "material": "vải",
-    "soldQuantity": 9521,
-    "categories": [
-      "Phòng ăn",
-      "Phòng khách"
-    ]
-  },
-  {
-    "productCode": "SKU3075146829",
-    "productName": "Tủ bếp gỗ sồi hiện đại",
-    "price": 35000000.0,
-    "description": "Tủ bếp hoàn chỉnh gỗ sồi với thiết bị nhập khẩu",
-    "detailDescription": "Tủ bếp hoàn chỉnh gỗ sồi tự nhiên theo phong cách hiện đại.\nKích thước: 3.5x2.2x0.6m (L-shape)\nBao gồm: Tủ trên, tủ dưới, bàn đảo, chậu rửa inox\nThiết bị: Bếp từ, máy hút mùi, lò vi sóng\nBảo hành: 5 năm",
-    "inventoryQuantity": 3,
-    "material": "gỗ",
-    "soldQuantity": 2542,
-    "categories": [
-      "Nhà bếp và thiết bị"
-    ]
-  },
-  {
-    "productCode": "SKU6293580147",
-    "productName": "Bàn đảo bếp marble",
-    "price": 18000000.0,
-    "description": "Bàn đảo bếp với mặt đá marble tự nhiên và tủ chứa",
-    "detailDescription": "Bàn đảo bếp cao cấp với mặt đá marble trắng Ý và tủ chứa đa năng.\nKích thước: 200x90x95cm\nChất liệu: Đá marble tự nhiên, tủ gỗ MFC\nTính năng: 4 ngăn kéo, 2 tủ mở\nBảo hành: 3 năm",
+    "productCode": "MUS654987012",
+    "productName": "Piano Cơ Upright Yamaha",
+    "price": 65000000.0,
+    "description": "Piano cơ Upright chất lượng cao, âm thanh phong phú và độ bền vượt trội",
+    "detailDescription": "Piano cơ Upright tiêu chuẩn, búa đàn Royal George Felt, 3 pedal.\nChất liệu: Gỗ Vân Sam (Spruce) nguyên khối\nKích thước: Cao 121cm\nBảo hành: 5 năm, bao gồm lên dây miễn phí 2 lần",
     "inventoryQuantity": 5,
-    "material": "đá",
-    "soldQuantity": 1237,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765385585/t%E1%BA%A3i_xu%E1%BB%91ng_e9qvn7.jpg"
+    ],
+    "soldQuantity": 150,
     "categories": [
-      "Nhà bếp và thiết bị"
+      "Đàn Piano"
     ]
   },
   {
-    "productCode": "SKU8537461029",
-    "productName": "Bộ dao kéo nhà bếp cao cấp",
-    "price": 3500000.0,
-    "description": "Bộ dao kéo nhà bếp chuyên nghiệp với giá đỡ gỗ",
-    "detailDescription": "Bộ dao kéo nhà bếp gồm 7 món với lưỡi dao thép carbon cao cấp.\nGồm: 1 dao chặt, 1 dao thái, 1 dao gọt, 1 dao bánh mì, 1 kéo, 1 thanh mài dao, 1 giá đỡ gỗ\nChất liệu: Thép carbon Nhật Bản\nBảo hành: 10 năm",
-    "inventoryQuantity": 25,
-    "material": "gỗ",
-    "soldQuantity": 7777,
-    "categories": [
-      "Nhà bếp và thiết bị",
-      "Phòng ăn"
-    ]
-  },
-  {
-    "productCode": "SKU1829304567",
-    "productName": "Bàn làm việc gỗ công nghiệp",
-    "price": 4500000.0,
-    "description": "Bàn làm việc hiện đại với ngăn kéo và kệ sách tích hợp",
-    "detailDescription": "Bàn làm việc đa năng với thiết kế tối ưu cho văn phòng tại nhà.\nKích thước: 140x70x75cm\nTính năng: 3 ngăn kéo, kệ sách bên cạnh\nChất liệu: Gỗ MDF phủ melamine chống trầy\nMàu sắc: Trắng, Nâu, Xám",
-    "inventoryQuantity": 22,
-    "material": "gỗ",
-    "soldQuantity": 4442,
-    "categories": [
-      "Văn phòng tại nhà̉"
-    ]
-  },
-  {
-    "productCode": "SKU4570182639",
-    "productName": "Ghế văn phòng ergonomic",
-    "price": 6200000.0,
-    "description": "Ghế văn phòng cao cấp với thiết kế ergonomic hỗ trợ lưng",
-    "detailDescription": "Ghế văn phòng cao cấp với tính năng điều chỉnh đa chiều.\nTính năng: Nâng hạ, nghiêng lưng, tựa đầu có thể điều chỉnh\nChất liệu: Lưới thoáng khí, đệm mút memory foam\nTải trọng: 150kg\nBảo hành: 3 năm",
-    "inventoryQuantity": 18,
-    "material": "vải",
-    "soldQuantity": 2521,
-    "categories": [
-      "Văn phòng tại nhà̉"
-    ]
-  },
-  {
-    "productCode": "SKU9641073852",
-    "productName": "Tủ hồ sơ 4 ngăn kéo",
-    "price": 3800000.0,
-    "description": "Tủ hồ sơ thép với 4 ngăn kéo và khóa an toàn",
-    "detailDescription": "Tủ hồ sơ văn phòng chuyên nghiệp với hệ thống khóa tập trung.\nKích thước: 46x71x132cm\nChất liệu: Thép sơn tĩnh điện\nTính năng: Ray trượt êm, khóa tập trung\nMàu sắc: Xám, Trắng, Đen",
-    "inventoryQuantity": 15,
-    "material": "đá",
-    "soldQuantity": 5235,
-    "categories": [
-      "Văn phòng tại nhà̉"
-    ]
-  },
-  {
-    "productCode": "SKU2586174930",
-    "productName": "Giường tầng trẻ em",
-    "price": 12000000.0,
-    "description": "Giường tầng an toàn cho trẻ em với thang leo và lan can",
-    "detailDescription": "Giường tầng trẻ em với thiết kế an toàn và thú vị.\nKích thước: 200x100x170cm\nTính năng: Lan can cao, thang leo an toàn, ngăn kéo chứa đồ\nChất liệu: Gỗ thông tự nhiên sơn không độc hại\nPhù hợp: Trẻ từ 6-16 tuổi",
-    "inventoryQuantity": 10,
-    "material": "gỗ",
-    "soldQuantity": 6433,
-    "categories": [
-      "Phòng trẻ em"
-    ]
-  },
-  {
-    "productCode": "SKU3740629158",
-    "productName": "Bàn học trẻ em điều chỉnh được",
-    "price": 3200000.0,
-    "description": "Bàn học có thể điều chỉnh độ cao phù hợp với lứa tuổi",
-    "detailDescription": "Bàn học thông minh có thể điều chỉnh theo chiều cao của trẻ.\nKích thước: 100x60cm, cao từ 54-76cm\nTính năng: Điều chỉnh độ cao và nghiêng mặt bàn\nChất liệu: Gỗ MDF và khung thép\nPhù hợp: Trẻ từ 3-15 tuổi",
-    "inventoryQuantity": 28,
-    "material": "gỗ",
-    "soldQuantity": 1242,
-    "categories": [
-      "Phòng trẻ em",
-      "Văn phòng tại nhà̉"
-    ]
-  },
-  {
-    "productCode": "SKU6851940372",
-    "productName": "Tủ đồ chơi đa màu",
-    "price": 2800000.0,
-    "description": "Tủ đồ chơi với nhiều ngăn chứa và màu sắc tươi sáng",
-    "detailDescription": "Tủ đồ chơi với thiết kế nhiều màu sắc, giúp trẻ học cách sắp xếp.\nKích thước: 120x40x90cm\nTính năng: 9 ngăn nhựa có thể tháo rời\nMàu sắc: Đa màu tươi sáng\nChất liệu: Gỗ MDF và nhựa ABS an toàn",
-    "inventoryQuantity": 20,
-    "material": "gỗ",
-    "soldQuantity": 2523,
-    "categories": [
-      "Phòng trẻ em"
-    ]
-  },
-  {
-    "productCode": "SKU5139672804",
-    "productName": "Tủ lavabo đôi",
-    "price": 8500000.0,
-    "description": "Tủ lavabo đôi với chậu sứ và gương LED tích hợp",
-    "detailDescription": "Tủ lavabo đôi cao cấp với thiết kế hiện đại cho phòng tắm lớn.\nKích thước: 150x50x85cm\nBao gồm: 2 chậu lavabo sứ, gương LED 150cm\nChất liệu: Gỗ chống ẩm, chậu sứ cao cấp\nTính năng: Đèn LED, 4 ngăn kéo",
+    "productCode": "MUS309185724",
+    "productName": "Keyboard Arranger chuyên nghiệp",
+    "price": 28000000.0,
+    "description": "Keyboard 76 phím, chức năng Arranger (tự đệm) và hàng ngàn âm sắc",
+    "detailDescription": "Keyboard Arranger 76 phím, cảm ứng lực, màn hình cảm ứng màu.\nTính năng: 1200 âm sắc, 400 điệu đệm, 128 MB Sampling ROM\nCổng kết nối: MIDI, USB, Audio In/Out\nPhù hợp: Biểu diễn và sáng tác chuyên nghiệp",
     "inventoryQuantity": 12,
-    "material": "gỗ",
-    "soldQuantity": 5125,
+    "soldQuantity": 420,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765385625/t%E1%BA%A3i_xu%E1%BB%91ng_1_k9ywts.jpg"
+    ],
     "categories": [
-      "Phòng tắm"
+      "Đàn Organ - Keyboard"
     ]
   },
   {
-    "productCode": "SKU8295763041",
-    "productName": "Vòi sen cây cao cấp",
-    "price": 4200000.0,
-    "description": "Vòi sen cây với chức năng massage và điều chỉnh nhiệt độ",
-    "detailDescription": "Vòi sen cây cao cấp với nhiều chế độ xịt nước và màn hình LED hiển thị nhiệt độ.\nChất liệu: Inox 304, đầu sen ABS\nTính năng: 5 chế độ xịt, màn hình LED nhiệt độ\nBảo hành: 5 năm\nXuất xứ: Đức",
-    "inventoryQuantity": 16,
-    "material": "đá",
-    "soldQuantity": 1576,
-    "categories": [
-      "Phòng tắm"
-    ]
-  },
-  {
-    "productCode": "SKU4637281950",
-    "productName": "Gương phòng tắm có đèn",
-    "price": 1800000.0,
-    "description": "Gương phòng tắm với đèn LED chống mù sương",
-    "detailDescription": "Gương phòng tắm cao cấp với công nghệ chống mù sương và đèn LED tiết kiệm điện.\nKích thước: 80x60cm\nTính năng: Đèn LED, chống mù sương, cảm ứng bật/tắt\nChất liệu: Kính silver cao cấp\nBảo hành: 2 năm",
-    "inventoryQuantity": 30,
-    "soldQuantity": 7465,
-    "material": "đá",
-    "categories": [
-      "Phòng tắm",
-      "Phòng ngủ",
-      "Văn phòng tại nhà̉"
-    ]
-  },
-  {
-    "productCode": "SKU7428596310",
-    "productName": "Thảm phòng khách len tự nhiên",
-    "price": 2500000.0,
-    "description": "Thảm len tự nhiên với họa tiết hiện đại cho phòng khách",
-    "detailDescription": "Thảm len tự nhiên cao cấp từ New Zealand với họa tiết geometric hiện đại.\nKích thước: 200x150cm\nChất liệu: 100% len tự nhiên\nHọa tiết: Geometric, Abstract\nMàu sắc: Xám, Be, Xanh mint\nBảo hành: 1 năm",
-    "inventoryQuantity": 35,
-    "soldQuantity": 2492,
-    "material": "vải",
-    "categories": [
-      "Phòng khách",
-      "Phòng ngủ",
-      "Phòng ăn"
-    ]
-  },
-  {
-    "productCode": "SKU1850396742",
-    "productName": "Đèn ngủ để bàn LED",
-    "price": 850000.0,
-    "description": "Đèn ngủ LED có thể điều chỉnh ánh sáng và màu sắc",
-    "detailDescription": "Đèn ngủ thông minh với công nghệ LED tiết kiệm điện.\nTính năng: Điều chỉnh độ sáng, đổi màu ánh sáng, hẹn giờ tắt\nKích thước: 15x15x25cm\nNguồn: Sạc USB-C\nThời gian sử dụng: 12 giờ liên tục\nBảo hành: 1 năm",
-    "inventoryQuantity": 50,
-    "soldQuantity": 2567,
-    "material": "đá",
-    "categories": [
-      "Phòng ngủ",
-      "Phòng trẻ em",
-      "Văn phòng tại nhà̉"
-    ]
-  },
-  {
-    "productCode": "SKU9263071485",
-    "productName": "Máy pha cà phê tự động",
-    "price": 15000000.0,
-    "description": "Máy pha cà phê espresso tự động với màn hình cảm ứng",
-    "detailDescription": "Máy pha cà phê tự động cao cấp của thương hiệu Ý với công nghệ hiện đại.\nTính năng: Màn hình cảm ứng, xay hạt tự động, tạo bọt sữa\nDung tích: Bình nước 1.8L, hộp hạt 250g\nCông suất: 1350W\nBảo hành: 2 năm tại Việt Nam",
+    "productCode": "MUS746291058",
+    "productName": "Guitar Điện Fender Stratocaster",
+    "price": 22000000.0,
+    "description": "Guitar điện dáng Stratocaster cổ điển, 3 single-coil pickups",
+    "detailDescription": "Guitar điện thân Alder, cần Maple, mặt phím Rosewood.\nTrang bị: 3 Single-Coil Pickups, cần Tremolo 2 điểm\nMàu sắc: Sunburst\nPhù hợp: Rock, Blues, Pop",
     "inventoryQuantity": 8,
-    "soldQuantity": 2228,
-    "material": "đá",
+    "soldQuantity": 700,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765385679/t%E1%BA%A3i_xu%E1%BB%91ng_2_ywflkv.jpg"
+    ],
     "categories": [
-      "Nhà bếp và thiết bị",
-      "Văn phòng tại nhà̉",
-      "Phòng ăn"
+      "Đàn Guitar"
     ]
   },
   {
-    "productCode": "SKU5074819362",
-    "productName": "Kệ sách văn phòng 5 tầng",
+    "productCode": "MUS112233445",
+    "productName": "Bộ Trống Điện Tử Mesh Head",
+    "price": 14500000.0,
+    "description": "Bộ trống điện tử với mặt lưới (mesh head) êm ái, giảm tiếng ồn",
+    "detailDescription": "Bộ trống điện tử 5 miếng, mặt lưới thế hệ mới, cảm ứng kép (dual-zone).\nBao gồm: Hi-Hat, Crash, Ride Cymbal\nTính năng: 40 bộ tiếng trống, cổng MIDI/USB\nPhù hợp: Tập luyện tại nhà",
+    "inventoryQuantity": 18,
+    "soldQuantity": 1300,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765385725/t%E1%BA%A3i_xu%E1%BB%91ng_3_iyhl6n.jpg"
+    ],
+    "categories": [
+      "Trống Drum"
+    ]
+  },
+  {
+    "productCode": "MUS580392746",
+    "productName": "Amplifier Bass 100W",
+    "price": 8500000.0,
+    "description": "Amply chuyên dụng cho Bass, công suất 100W, loa 15-inch",
+    "detailDescription": "Amplifier Bass với EQ 4-band, Compressor tích hợp, và cổng Balanced Line Out.\nCông suất: 100W\nLoa: 1x15-inch\nTính năng: Chế độ Drive switchable",
+    "inventoryQuantity": 10,
+    "soldQuantity": 350,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765385759/t%E1%BA%A3i_xu%E1%BB%91ng_4_n5ljdp.jpg"
+    ],
+    "categories": [
+      "Amplifiers"
+    ]
+  },
+  {
+    "productCode": "MUS918475263",
+    "productName": "Looper Pedal cho Guitar",
     "price": 3200000.0,
-    "description": "Kệ sách kim loại 5 tầng cho văn phòng và thư viện gia đình",
-    "detailDescription": "Kệ sách kim loại với thiết kế hiện đại và khả năng chịu tải cao.\nKích thước: 80x30x180cm\nChất liệu: Thép sơn tĩnh điện, kệ gỗ MDF\nTải trọng mỗi tầng: 30kg\nMàu sắc: Trắng, Đen, Xám\nLắp ráp dễ dàng",
-    "inventoryQuantity": 25,
-    "soldQuantity": 3338,
-    "material": "gỗ",
+    "description": "Pedal Looper với thời gian ghi 10 phút và không giới hạn lớp ghi",
+    "detailDescription": "Bàn đạp hiệu ứng Looper đơn giản, 1 nút điều khiển, chất lượng âm thanh 24-bit.\nThời gian ghi: 10 phút\nTính năng: Undo/Redo, Stop/Clear\nHousing: Kim loại nhỏ gọn",
+    "inventoryQuantity": 45,
+    "soldQuantity": 3500,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765385798/t%E1%BA%A3i_xu%E1%BB%91ng_5_ofyywh.jpg"
+    ],
     "categories": [
-      "Văn phòng tại nhà̉",
-      "Phòng khách",
-      "Phòng trẻ em"
+      "Effect"
     ]
   },
   {
-    "productCode": "SKU6417285039",
-    "productName": "Bộ đệm ghế ngoài trời chống nước",
-    "price": 1200000.0,
-    "description": "Bộ đệm ghế ngoài trời với vải chống nước và chống tia UV",
-    "detailDescription": "Bộ đệm ghế ngoài trời gồm đệm lưng và đệm ngồi với chất liệu chống thời tiết.\nKích thước: 50x50cm (ngồi), 50x40cm (lưng)\nChất liệu: Vải polyester chống nước, ruột bông tổng hợp\nMàu sắc: Xanh navy, Đỏ gạch, Xám\nBảo hành: 6 tháng",
-    "inventoryQuantity": 40,
-    "soldQuantity": 4442,
-    "material": "vải",
+    "productCode": "MUS246801357",
+    "productName": "Trumpet Bb mạ bạc",
+    "price": 12000000.0,
+    "description": "Kèn Trumpet khóa Bb, thân đồng thau mạ bạc cao cấp",
+    "detailDescription": "Trumpet khóa Bb với van Monel pistons siêu nhẹ và bền, mạ bạc.\nKèm theo: Hộp đựng cứng, Mouthpiece\nPhù hợp: Biểu diễn chuyên nghiệp và dàn nhạc",
+    "inventoryQuantity": 7,
+    "soldQuantity": 300,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765385824/t%E1%BA%A3i_xu%E1%BB%91ng_6_dcvefp.jpg"
+    ],
     "categories": [
-      "Ngoài trời"
+      "Nhạc cụ hơi"
+    ]
+  },
+  {
+    "productCode": "MUS805491623",
+    "productName": "Cello size 4/4",
+    "price": 25000000.0,
+    "description": "Cello size 4/4, mặt gỗ Spruce, lưng Maple vân đẹp",
+    "detailDescription": "Cello thủ công size 4/4, hoàn thiện bằng vẹc-ni dầu, âm thanh sâu lắng.\nChất liệu: Mặt Spruce, Lưng/hông/cần Maple\nBao gồm: Vĩ Cello, túi đựng mềm, nhựa thông",
+    "inventoryQuantity": 6,
+    "soldQuantity": 100,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765385865/t%E1%BA%A3i_xu%E1%BB%91ng_7_cgabxe.jpg"
+    ],
+    "categories": [
+      "Nhạc cụ dây"
+    ]
+  },
+  {
+    "productCode": "MUS777888999",
+    "productName": "Capo kim loại cho Guitar",
+    "price": 350000.0,
+    "description": "Capo kim loại lò xo mạnh mẽ, dùng cho Guitar Acoustic và Classic",
+    "detailDescription": "Capo hợp kim nhôm, đệm silicone bảo vệ cần đàn.\nTính năng: Kẹp chặt, dễ dàng di chuyển bằng một tay\nPhù hợp: 6 dây Guitar",
+    "inventoryQuantity": 150,
+    "soldQuantity": 8000,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765385907/t%E1%BA%A3i_xu%E1%BB%91ng_8_gzutvk.jpg"
+    ],
+    "categories": [
+      "Phụ kiện"
+    ]
+  },
+  {
+    "productCode": "MUS444555666",
+    "productName": "Tai nghe kiểm âm phòng thu",
+    "price": 4500000.0,
+    "description": "Tai nghe kiểm âm Closed-back, dải tần rộng, âm thanh trung thực",
+    "detailDescription": "Tai nghe Over-ear chuyên dụng cho kiểm âm, thiết kế Closed-back cách âm tốt.\nDải tần: 10Hz - 30kHz\nTrở kháng: 80 Ohms\nDây cáp xoắn dài 3m có thể tháo rời",
+    "inventoryQuantity": 30,
+    "soldQuantity": 1200,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765385943/t%E1%BA%A3i_xu%E1%BB%91ng_9_avlupe.jpg"
+    ],
+    "categories": [
+      "Âm thanh"
+    ]
+  },
+  {
+    "productCode": "MUS101202303",
+    "productName": "Piano điện Compact 88 phím",
+    "price": 12000000.0,
+    "description": "Piano điện gọn nhẹ, 88 phím cảm ứng lực, phù hợp không gian nhỏ",
+    "detailDescription": "Piano điện 88 phím Graded Soft Touch, tích hợp loa 20W.\nTính năng: Metronome, 10 âm sắc\nTrọng lượng: 11.5 kg\nPhù hợp: Di chuyển và không gian hẹp",
+    "inventoryQuantity": 25,
+    "soldQuantity": 900,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765385981/t%E1%BA%A3i_xu%E1%BB%91ng_10_bckmhp.jpg"
+    ],
+    "categories": [
+      "Đàn Piano"
+    ]
+  },
+  {
+    "productCode": "MUS908765432",
+    "productName": "Synthesizer Analog 37 phím",
+    "price": 18000000.0,
+    "description": "Synthesizer Analog đa âm (polyphonic) với 37 phím full-size",
+    "detailDescription": "Synthesizer Analog với 4 voice, 2 VCOs mỗi voice, bộ lọc Ladder Filter.\nTính năng: Arpeggiator, Sequencer, MIDI In/Out\nPhù hợp: Tạo âm thanh độc đáo, âm nhạc điện tử",
+    "inventoryQuantity": 10,
+    "soldQuantity": 250,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765386022/t%E1%BA%A3i_xu%E1%BB%91ng_11_ntbxs2.jpg"
+    ],
+    "categories": [
+      "Đàn Organ - Keyboard"
+    ]
+  },
+  {
+    "productCode": "MUS665544332",
+    "productName": "Ukulele Concert Gỗ Mahogany",
+    "price": 1500000.0,
+    "description": "Ukulele dáng Concert, thân gỗ Mahogany, âm thanh ấm áp",
+    "detailDescription": "Ukulele size Concert (23-inch), mặt trước, lưng và hông đều là Mahogany.\nKhóa đàn: Khóa đúc (Die-cast)\nPhụ kiện kèm: Bao đựng, dây sơ cua",
+    "inventoryQuantity": 80,
+    "soldQuantity": 5000,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765386058/t%E1%BA%A3i_xu%E1%BB%91ng_12_kdnbks.jpg"
+    ],
+    "categories": [
+      "Đàn Guitar"
+    ]
+  },
+  {
+    "productCode": "MUS876123459",
+    "productName": "Cymbal Ride 20-inch",
+    "price": 4800000.0,
+    "description": "Cymbal Ride 20 inch, hợp kim B20, âm thanh rõ ràng, sustain dài",
+    "detailDescription": "Cymbal Ride 20-inch, làm từ hợp kim đồng B20 chất lượng cao.\nTính chất: Âm thanh ấm, dải động rộng\nPhù hợp: Jazz, Rock và Funk",
+    "inventoryQuantity": 15,
+    "soldQuantity": 600,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765386090/t%E1%BA%A3i_xu%E1%BB%91ng_13_xwxyf1.jpg"
+    ],
+    "categories": [
+      "Trống Drum"
+    ]
+  },
+  {
+    "productCode": "MUS345678901",
+    "productName": "Bộ Loa Monitor phòng thu 5 inch",
+    "price": 11000000.0,
+    "description": "Bộ 2 loa monitor phòng thu Active 5 inch, âm thanh phẳng, chi tiết",
+    "detailDescription": "Bộ 2 loa Monitor Active, loa trầm 5-inch, loa treble 1-inch Dome lụa.\nCông suất: 50W RMS mỗi loa\nĐầu vào: XLR, TRS, RCA\nPhù hợp: Mix nhạc và Master nhạc",
+    "inventoryQuantity": 10,
+    "soldQuantity": 450,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765386129/t%E1%BA%A3i_xu%E1%BB%91ng_14_od840f.jpg"
+    ],
+    "categories": [
+      "Âm thanh"
+    ]
+  },
+  {
+    "productCode": "MUS567890123",
+    "productName": "Bộ Dây cáp Patch Cable (6 sợi)",
+    "price": 750000.0,
+    "description": "Bộ 6 dây cáp Patch Cable, jack vuông, dùng kết nối các pedal effect",
+    "detailDescription": "Bộ 6 dây cáp Patch Cable 15cm, jack vuông mạ vàng\nChất liệu: Đồng không oxy (OFC)\nPhù hợp: Kết nối các bàn đạp Effect",
+    "inventoryQuantity": 120,
+    "soldQuantity": 6000,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765386168/t%E1%BA%A3i_xu%E1%BB%91ng_15_xykxbx.jpg"
+    ],
+    "categories": [
+      "Phụ kiện"
+    ]
+  },
+  {
+    "productCode": "MUS210987654",
+    "productName": "Harmonica Diatonic 10 Lỗ",
+    "price": 850000.0,
+    "description": "Kèn Harmonica Diatonic 10 lỗ, khóa C, cho nhạc Blues và Folk",
+    "detailDescription": "Harmonica Diatonic 10 lỗ, comb bằng nhựa ABS, lưỡi gà đồng\nKhóa: C Major\nÂm thanh: Sáng, dễ uốn nốt (bending)",
+    "inventoryQuantity": 50,
+    "soldQuantity": 3200,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765386198/t%E1%BA%A3i_xu%E1%BB%91ng_16_pkweua.jpg"
+    ],
+    "categories": [
+      "Nhạc cụ hơi"
+    ]
+  },
+  {
+    "productCode": "MUS432109876",
+    "productName": "Contrabass (Upright Bass) 3/4",
+    "price": 45000000.0,
+    "description": "Contrabass size 3/4, mặt gỗ Spruce nguyên tấm, âm thanh lớn và sâu",
+    "detailDescription": "Contrabass size 3/4, phù hợp cho dàn nhạc và Jazz\nChất liệu: Mặt Spruce, Lưng/hông Maple\nHoàn thiện: Vẹc-ni nâu đậm\nBao gồm: Túi đựng, Vĩ",
+    "inventoryQuantity": 3,
+    "soldQuantity": 50,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765386232/t%E1%BA%A3i_xu%E1%BB%91ng_17_zi2tzd.jpg"
+    ],
+    "categories": [
+      "Nhạc cụ dây"
+    ]
+  },
+  {
+    "productCode": "MUS889977665",
+    "productName": "Compressor Pedal Guitar",
+    "price": 2700000.0,
+    "description": "Pedal hiệu ứng Compressor, kiểm soát dải động và tăng sustain",
+    "detailDescription": "Bàn đạp Compressor dùng cho Guitar, mang lại âm thanh đồng đều và dày dặn.\nTính năng: Kiểm soát Attack, Sustain, Level\nNguồn: DC 9V",
+    "inventoryQuantity": 25,
+    "soldQuantity": 1800,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765386272/t%E1%BA%A3i_xu%E1%BB%91ng_18_stpxf3.jpg"
+    ],
+    "categories": [
+      "Effect"
+    ]
+  },
+  {
+    "productCode": "MUS998877665",
+    "productName": "Amplifier Acoustic 40W",
+    "price": 6500000.0,
+    "description": "Amply chuyên dụng cho Guitar Acoustic, công suất 40W, 2 kênh",
+    "detailDescription": "Amplifier Acoustic với 2 kênh (Guitar và Mic), Reverb và Chorus tích hợp.\nCông suất: 40W RMS\nLoa: 8-inch Custom-made\nTính năng: Anti-Feedback",
+    "inventoryQuantity": 15,
+    "soldQuantity": 650,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765386304/t%E1%BA%A3i_xu%E1%BB%91ng_19_yiucl3.jpg"
+    ],
+    "categories": [
+      "Amplifiers"
+    ]
+  },
+  {
+    "productCode": "MUS703040506",
+    "productName": "Phần mềm DAW Logic Pro X",
+    "price": 5800000.0,
+    "description": "Phần mềm Digital Audio Workstation (DAW) chuyên nghiệp cho Mac",
+    "detailDescription": "Bản quyền phần mềm Logic Pro X (License Key) mới nhất.\nTính năng: Hàng ngàn instrument và effect, công cụ Mix và Master mạnh mẽ\nPhù hợp: Sáng tác, sản xuất âm nhạc",
+    "inventoryQuantity": 50,
+    "soldQuantity": 2000,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765386334/t%E1%BA%A3i_xu%E1%BB%91ng_20_kuqe4j.jpg"
+    ],
+    "categories": [
+      "Âm thanh"
+    ]
+  },
+  {
+    "productCode": "MUS506070809",
+    "productName": "Metronome cơ học Pyramid",
+    "price": 950000.0,
+    "description": "Metronome cơ học dáng Pyramid cổ điển, độ chính xác cao",
+    "detailDescription": "Metronome cơ học, không dùng pin, tiếng tích-tắc rõ ràng.\nTempo: 40-208 nhịp/phút\nChất liệu: Vỏ gỗ\nPhù hợp: Luyện tập Piano, Guitar và các nhạc cụ khác",
+    "inventoryQuantity": 70,
+    "soldQuantity": 4500,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765386371/t%E1%BA%A3i_xu%E1%BB%91ng_21_o5ps3s.jpg"
+    ],
+    "categories": [
+      "Phụ kiện"
+    ]
+  },
+  {
+    "productCode": "MUS333444555",
+    "productName": "Đàn Organ Trẻ em 49 phím",
+    "price": 990000.0,
+    "description": "Đàn Organ điện tử 49 phím nhỏ gọn cho trẻ em mới làm quen",
+    "detailDescription": "Keyboard 49 phím mini, 100 âm sắc, 50 điệu đệm.\nTính năng: Ghi âm đơn giản, chế độ hướng dẫn\nNguồn: Pin hoặc adapter 9V\nPhù hợp: Trẻ từ 3-7 tuổi",
+    "inventoryQuantity": 90,
+    "soldQuantity": 6000,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765386400/t%E1%BA%A3i_xu%E1%BB%91ng_22_sh4bbr.jpg"
+    ],
+    "categories": [
+      "Đàn Organ - Keyboard"
+    ]
+  },
+  {
+    "productCode": "MUS115599337",
+    "productName": "Hộp đựng Guitar cứng cáp",
+    "price": 2500000.0,
+    "description": "Hộp đựng (Hardcase) cho Guitar Acoustic, bảo vệ đàn tuyệt đối",
+    "detailDescription": "Hộp đựng cứng, vỏ ngoài ABS chịu lực, lót nhung mềm bên trong.\nPhù hợp: Dáng Dreadnought\nTính năng: Khóa kim loại an toàn, ngăn chứa phụ kiện",
+    "inventoryQuantity": 30,
+    "soldQuantity": 1100,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765386434/t%E1%BA%A3i_xu%E1%BB%91ng_23_nbrfrq.jpg"
+    ],
+    "categories": [
+      "Phụ kiện"
+    ]
+  },
+  {
+    "productCode": "MUS709080123",
+    "productName": "Flute Concert C",
+    "price": 8500000.0,
+    "description": "Sáo Flute Concert khóa C, thân mạ bạc, âm thanh trong trẻo",
+    "detailDescription": "Flute Concert khóa C, thiết kế kiểu closed-hole, E-mechanism tích hợp.\nChất liệu: Đồng thau mạ bạc\nPhù hợp: Học sinh cấp độ trung bình",
+    "inventoryQuantity": 15,
+    "soldQuantity": 400,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765386467/t%E1%BA%A3i_xu%E1%BB%91ng_24_qpajcx.jpg"
+    ],
+    "categories": [
+      "Nhạc cụ hơi"
+    ]
+  },
+  {
+    "productCode": "MUS607080901",
+    "productName": "Viola size 15-inch",
+    "price": 18000000.0,
+    "description": "Viola size 15-inch tiêu chuẩn, âm thanh trầm ấm hơn Violin",
+    "detailDescription": "Viola size 15-inch, mặt gỗ Spruce, lưng Maple.\nHoàn thiện: Vẹc-ni thủ công\nPhù hợp: Người chơi có kinh nghiệm",
+    "inventoryQuantity": 8,
+    "soldQuantity": 200,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765386514/t%E1%BA%A3i_xu%E1%BB%91ng_25_d733ap.jpg"
+    ],
+    "categories": [
+      "Nhạc cụ dây"
+    ]
+  },
+  {
+    "productCode": "MUS987012345",
+    "productName": "Microphone Dynamic cho Sân khấu",
+    "price": 2500000.0,
+    "description": "Microphone Dynamic chuyên dụng cho biểu diễn sân khấu, độ bền cao",
+    "detailDescription": "Microphone Dynamic, mô hình thu Cardioid, giảm thiểu tiếng ồn xung quanh.\nPhụ kiện kèm: Kẹp mic, túi đựng\nPhù hợp: Hát live, thuyết trình",
+    "inventoryQuantity": 60,
+    "soldQuantity": 3800,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765386556/t%E1%BA%A3i_xu%E1%BB%91ng_26_wr0dev.jpg"
+    ],
+    "categories": [
+      "Âm thanh"
+    ]
+  },
+  {
+    "productCode": "MUS123987456",
+    "productName": "Acoustic Foam Set (Bộ 12 tấm)",
+    "price": 1200000.0,
+    "description": "Bộ 12 tấm mút tiêu âm (Acoustic Foam) dùng cho phòng thu",
+    "detailDescription": "Mút tiêu âm hình kim tự tháp, mật độ cao, cải thiện chất lượng âm học.\nKích thước: 30x30x5cm mỗi tấm\nMàu sắc: Đen\nPhù hợp: Phòng thu âm, phòng nghe nhạc",
+    "inventoryQuantity": 50,
+    "soldQuantity": 2500,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765386590/t%E1%BA%A3i_xu%E1%BB%91ng_27_mwn4pt.jpg"
+    ],
+    "categories": [
+      "Âm thanh"
+    ]
+  },
+  {
+    "productCode": "MUS445566778",
+    "productName": "Distortion Pedal High Gain",
+    "price": 3000000.0,
+    "description": "Pedal Distortion High Gain, âm thanh mạnh mẽ cho Rock và Metal",
+    "detailDescription": "Bàn đạp Distortion, 3 núm điều chỉnh: Tone, Gain, Level.\nÂm thanh: Distortion dày, mạnh mẽ, phù hợp các thể loại nhạc nặng\nNguồn: DC 9V",
+    "inventoryQuantity": 20,
+    "soldQuantity": 1500,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765386628/t%E1%BA%A3i_xu%E1%BB%91ng_28_vjigen.jpg"
+    ],
+    "categories": [
+      "Effect"
+    ]
+  },
+  {
+    "productCode": "MUS778899001",
+    "productName": "Bass Guitar 4 dây",
+    "price": 15000000.0,
+    "description": "Bass Guitar 4 dây, thân gỗ Ash, cần Maple, 2 Humbucker Pickups",
+    "detailDescription": "Bass Guitar 4 dây, active electronics, 24 phím.\nChất liệu: Thân Ash, cần Maple, mặt phím Rosewood\nMàu sắc: Natural Satin\nPhù hợp: Pop, Rock, Jazz",
+    "inventoryQuantity": 10,
+    "soldQuantity": 480,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765386661/t%E1%BA%A3i_xu%E1%BB%91ng_29_tuwtpa.jpg"
+    ],
+    "categories": [
+      "Đàn Guitar"
+    ]
+  },
+  {
+    "productCode": "MUS223344556",
+    "productName": "Máy ghi âm số cầm tay",
+    "price": 4000000.0,
+    "description": "Máy ghi âm số cầm tay, chất lượng 24-bit/96kHz, tích hợp Mic X/Y",
+    "detailDescription": "Máy ghi âm cầm tay chuyên nghiệp, màn hình LCD, ghi âm trực tiếp vào thẻ SD.\nMic: Cấu hình X/Y Stereo\nKết nối: Line/Mic In\nPhù hợp: Ghi âm buổi diễn, phỏng vấn, Foley",
+    "inventoryQuantity": 25,
+    "soldQuantity": 1050,
+    "medias": [
+      "https://res.cloudinary.com/dgwnoquie/image/upload/v1765386689/t%E1%BA%A3i_xu%E1%BB%91ng_30_b761dm.jpg"
+    ],
+    "categories": [
+      "Âm thanh"
     ]
   }
 ]

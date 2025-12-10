@@ -1,48 +1,60 @@
 [
   {
-    "categoryName": "Phòng ngủ",
+    "categoryName": "Đàn Piano",
     "description": "",
     "parentId": null,
     "promotionId": null
   },
   {
-    "categoryName": "Ngoài trời",
+    "categoryName": "Đàn Organ - Keyboard",
     "description": "",
     "parentId": null,
     "promotionId": null
   },
   {
-    "categoryName": "Phòng khách",
+    "categoryName": "Đàn Guitar",
     "description": "",
     "parentId": null,
     "promotionId": null
   },
   {
-    "categoryName": "Nhà bếp và thiết bị",
+    "categoryName": "Trống Drum",
     "description": "",
     "parentId": null,
     "promotionId": null
   },
   {
-    "categoryName": "Văn phòng tại nhà̉",
+    "categoryName": "Amplifiers",
     "description": "",
     "parentId": null,
     "promotionId": null
   },
   {
-    "categoryName": "Phòng ăn",
+    "categoryName": "Effect",
     "description": "",
     "parentId": null,
     "promotionId": null
   },
   {
-    "categoryName": "Phòng trẻ em",
+    "categoryName": "Nhạc cụ hơi",
     "description": "",
     "parentId": null,
     "promotionId": null
   },
   {
-    "categoryName": "Phòng tắm",
+    "categoryName": "Nhạc cụ dây",
+    "description": "",
+    "parentId": null,
+    "promotionId": null
+  },
+  {
+    "categoryName": "Phụ kiện",
+    "description": "",
+    "parentId": null,
+    "promotionId": null
+  },
+  {
+    "categoryName": "Âm thanh",
     "description": "",
     "parentId": null,
     "promotionId": null
