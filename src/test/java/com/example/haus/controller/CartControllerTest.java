@@ -18,7 +18,6 @@ import org.springframework.boot.test.autoconfigure.web.servlet.WebMvcTest;
 import org.springframework.boot.test.mock.mockito.MockBean;
 import org.springframework.http.MediaType;
 import org.springframework.test.web.servlet.MockMvc;
-import org.springframework.security.test.context.support.WithMockUser;
 
 import java.time.LocalDateTime;
 import java.util.List;
@@ -76,7 +75,6 @@ class CartControllerTest {
     }
 
     @Test
-    @WithMockUser(username = "user@mail.com")
     void addItemToCart_shouldReturnOk() throws Exception {
         Mockito.when(cartService.addToCart(eq("user@mail.com"), any(CartRequest.class)))
                 .thenReturn(cartResponse);
@@ -91,7 +89,6 @@ class CartControllerTest {
     }
 
     @Test
-    @WithMockUser(username = "user@mail.com")
     void getCart_shouldReturnOk() throws Exception {
         Mockito.when(cartService.getCart("user@mail.com")).thenReturn(cartResponse);
 
@@ -101,7 +98,6 @@ class CartControllerTest {
     }
 
     @Test
-    @WithMockUser(username = "user@mail.com")
     void removeItem_shouldReturnOk() throws Exception {
         Mockito.when(cartService.removeItem("user@mail.com", 1L)).thenReturn(cartResponse);
 
@@ -111,7 +107,6 @@ class CartControllerTest {
     }
 
     @Test
-    @WithMockUser(username = "user@mail.com")
     void updateCart_shouldReturnOk() throws Exception {
         Mockito.when(cartService.updateCart(eq("user@mail.com"), any(UpdateCartRequest.class)))
                 .thenReturn(cartResponse);
@@ -126,7 +121,6 @@ class CartControllerTest {
     }
 
     @Test
-    @WithMockUser(username = "user@mail.com")
     void clearCart_shouldReturnOk() throws Exception {
         Mockito.doNothing().when(cartService).clearCart("user@mail.com");
 
